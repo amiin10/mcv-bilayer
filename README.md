@@ -9,7 +9,7 @@ Department of Mechanical Engineering, Amirkabir University of Technology (Tehran
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25791288.svg)](https://doi.org/10.5281/zenodo.25791288)
 
 *(Replace the Zenodo badge with the real DOI after the first release.)*
 
@@ -128,7 +128,7 @@ If you use this code, please cite both the paper and the software release:
 Hosseini, S. M. A. & Mashayekh, A. Contact resistance and wave damping limit thermal-wave impedance matching in layered Maxwell–Cattaneo–Vernotte conductors. *(Scientific Reports, 2027, DOI once available)*.
 
 **Software**  
-Hosseini, S. M. A. & Mashayekh, A. (2025). mcv-bilayer: Companion code for layered MCV conduction with Kapitza resistance (Version 5.2.0). Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+Hosseini, S. M. A. & Mashayekh, A. (2025). mcv-bilayer: Companion code for layered MCV conduction with Kapitza resistance (Version 5.2.0). Zenodo. https://doi.org/10.5281/zenodo.25791288
 
 A ready-to-use `CITATION.cff` file is included in the repository.
 
