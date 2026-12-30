@@ -128,7 +128,7 @@ If you use this code, please cite both the paper and the software release:
 Hosseini, S. M. A. & Mashayekh, A. Contact resistance and wave damping limit thermal-wave impedance matching in layered Maxwell–Cattaneo–Vernotte conductors. *(Scientific Reports, 2027, DOI once available)*.
 
 **Software**  
-Hosseini, S. M. A. & Mashayekh, A. (2025). mcv-bilayer: Companion code for layered MCV conduction with Kapitza resistance (Version 5.2.0). Zenodo. https://doi.org/10.5281/zenodo.25791288
+Hosseini, S. M. A. & Mashayekh, A. (2027). mcv-bilayer: Companion code for layered Maxwell–Cattaneo–Vernotte conduction with Kapitza resistance. Zenodo. https://doi.org/10.5281/zenodo.25791288
 
 A ready-to-use `CITATION.cff` file is included in the repository.
 
