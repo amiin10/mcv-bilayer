@@ -94,24 +94,6 @@ python mcv_bilayer.py tables --out-dir ./output
 
 ---
 
-## Figure & table mapping
-
-Script identifiers map onto the published article as follows:
-
-| Script ID | Article figure / table          |
-|-----------|---------------------------------|
-| 5         | Fig. 2                          |
-| 12        | Fig. 3                          |
-| 13        | Fig. 4                          |
-| 14        | Fig. 5 (validation)             |
-| 15        | Fig. 6 (MCV vs two-temperature) |
-| 11        | Supplementary Fig. S1           |
-| table8    | Supplementary Table S1          |
-| table7    | Supplementary Table S2          |
-| table4    | Supplementary Table S3          |
-| table5    | Supplementary Table S4          |
-
----
 
 ## Repository layout
 
@@ -120,8 +102,7 @@ Script identifiers map onto the published article as follows:
 ├── mcv_bilayer.py      # complete companion code (single file)
 ├── README.md           # this file
 ├── LICENSE             # MIT
-├── CITATION.cff        # machine-readable citation metadata
-└── output/             # created on first run (figures + .tex tables)
+└── CITATION.cff        # machine-readable citation metadata
 ```
 
 ---
@@ -144,7 +125,7 @@ Script identifiers map onto the published article as follows:
 If you use this code, please cite both the paper and the software release:
 
 **Paper**  
-Hosseini, S. M. A. & Mashayekh, A. Contact resistance and wave damping limit thermal-wave impedance matching in layered Maxwell–Cattaneo–Vernotte conductors. *(journal, year, DOI once available)*.
+Hosseini, S. M. A. & Mashayekh, A. Contact resistance and wave damping limit thermal-wave impedance matching in layered Maxwell–Cattaneo–Vernotte conductors. *(Scientific Reports, 2027, DOI once available)*.
 
 **Software**  
 Hosseini, S. M. A. & Mashayekh, A. (2025). mcv-bilayer: Companion code for layered MCV conduction with Kapitza resistance (Version 5.2.0). Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
@@ -166,14 +147,11 @@ MIT License – see the file [`LICENSE`](LICENSE).
 
 Both authors reviewed the manuscript and the code.
 
----
 
-## Acknowledgements / AI use statement
-
-The authors used ChatGPT to improve the language of the original manuscript and GitHub Copilot to help write plotting code. During revision they used Claude (Anthropic) to edit the text, to correct and extend the finite-volume solver and the figure code, to help derive equations (12)–(14), and to find and check references. The authors checked the equations, code, numbers and references and take full responsibility for the content.
 
 ---
 
 ## Contact
 
-Corresponding author: Alireza Mashayekh – A.mashayekh@aut.ac.ir
+- **Code & software questions**: Seyed Mohammad Amin Hosseini – Amin.Hosseini1@aut.ac.ir  
+- **Corresponding author (paper)**: Alireza Mashayekh – A.mashayekh@aut.ac.ir
