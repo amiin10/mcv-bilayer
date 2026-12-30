@@ -145,7 +145,6 @@ MIT License – see the file [`LICENSE`](LICENSE).
 - **Seyed Mohammad Amin Hosseini** – conceptualization, methodology, software, formal analysis, investigation, visualization, original draft  
 - **Alireza Mashayekh** – supervision, conceptualization, review & editing  
 
-Both authors reviewed the manuscript and the code.
 
 
 
